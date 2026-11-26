@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
-import { projects } from "@/data/Projects";
+import { projects } from "@/data/projects";
 
 export function generateStaticParams() {
   return projects.map((p) => ({ id: p.id }));
