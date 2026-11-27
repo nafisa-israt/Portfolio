@@ -30,7 +30,7 @@ export const projects = [
     description:
       "FitLog is a dark, no-nonsense gym companion. Users browse a library of twelve lifts that cover every major muscle group, see the duration, calories and rating of each workout, add workouts to today's plan or save them, and watch their weekly work add up on the My Plan page. Live Plan and Saved counters in the navbar update as they go.",
     live: "https://fit-log-app-self.vercel.app/",
-    github: "", // paste your client repo link
+    github: "https://github.com/nafisa-israt/fit-log-app", 
     challenges: [
       "Managing shared state so the Plan and Saved counters in the navbar update instantly when a workout is added from any page.",
       "Creating a bold dark theme with a strong hero banner and workout cards that look good on every screen size.",
@@ -79,7 +79,7 @@ export const projects = [
     description:
       "WedPlan is a wedding planning platform where customers discover wedding services in categories like venues, photography, decoration, catering, makeup and fashion. They can search, filter by category or location, sort by price, and send booking requests that they track from their dashboard. Vendors manage their services and booking requests, admins approve services before they go live, and Stripe handles secure payments with role-based access.",
     live: "https://wedplan-client-omega-beryl.vercel.app/",
-    github: "", // paste your client repo link
+    github: "https://github.com/nafisa-israt/wedplan-client",
     challenges: [
       "Implementing role-based access for customers, vendors and admins with protected routes and separate dashboards.",
       "Integrating authentication and Stripe payments and keeping booking status consistent between client and server.",
