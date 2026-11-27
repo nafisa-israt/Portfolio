@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 import { projects } from "@/data/projects";
 
+export const instant = false;
+
 export function generateStaticParams() {
   return projects.map((p) => ({ id: p.id }));
 }
