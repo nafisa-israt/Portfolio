@@ -1,13 +1,13 @@
 @import "tailwindcss";
 
 @theme {
-  --color-plum: #4a1942;
-  --color-orchid: #a64d79;
-  --color-rose: #e8a5b5;
-  --color-blush: #f9e4ea;
-  --color-gold: #c9a27e;
-  --color-cream: #fff9f7;
-  --color-ink: #2b1b2e;
+  --color-plum: #4b1d6e;
+  --color-orchid: #e0489a;
+  --color-rose: #ff9ccc;
+  --color-blush: #ffeaf4;
+  --color-gold: #8b5cf6; /* এটা এখন বেগুনি, তাই pink→purple রেখা হয় */
+  --color-cream: #fff8fc;
+  --color-ink: #2a1f3d;
 }
 
 html {
@@ -15,10 +15,54 @@ html {
 }
 
 body {
-  background: var(--color-cream);
+  min-height: 100vh;
   color: var(--color-ink);
+  background: linear-gradient(180deg, #fff8fc 0%, #f8eeff 50%, #fff8fc 100%);
 }
 
 section {
   scroll-margin-top: 80px;
+}
+
+/* Hero background */
+#home {
+  background-image: linear-gradient(135deg, #fff1f8 0%, #f3e8ff 50%, #ffe9f3 100%);
+}
+
+/* Skills and Projects background */
+#skills,
+#projects {
+  background-image: linear-gradient(
+    135deg,
+    rgba(255, 205, 230, 0.55),
+    rgba(221, 214, 254, 0.55)
+  );
+}
+
+/* Gradient text: big headings and navbar logo */
+h1,
+header nav > a {
+  background-image: linear-gradient(90deg, #ec4899, #8b5cf6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+h1 {
+  display: inline-block;
+}
+
+/* Gradient buttons */
+a.bg-plum {
+  background-image: linear-gradient(135deg, #ec4899, #8b5cf6);
+  transition: filter 0.2s;
+}
+
+a.bg-plum:hover {
+  filter: brightness(1.12) saturate(1.1);
+}
+
+/* Footer */
+footer.bg-plum {
+  background-image: linear-gradient(135deg, #be185d, #6d28d9);
 }
