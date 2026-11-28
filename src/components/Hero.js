@@ -30,7 +30,7 @@ export default function Hero() {
 
           <div className="mt-7 flex flex-wrap gap-4 justify-center md:justify-start">
             <a
-              href="/resume.pdf"
+              href="/Nafisa_Anjum_Israt_Resume.pdf"
               download
               className="inline-flex items-center gap-2 bg-plum text-white px-6 py-3 rounded-full font-semibold hover:bg-orchid transition"
             >
